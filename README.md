@@ -1,12 +1,13 @@
 # DraftForge — Fearless Draft Scouting & Draft Organizer
 
 **▶ Live demo (works in your browser in under 2 minutes, no install, no login):**
-open `app/index.html` from this repository, or serve the folder with any static
-server — see “Run it” below. Click **Load example draft (30 seconds)** to see a
-Fearless series already in Game 2, with Game 1's ten picks permanently removed.
+https://kobayashi0309.github.io/draftforge-cloud9-jetbrains/app/
+Click **Load example draft (30 seconds)** to see a Fearless series already in
+Game 2, with Game 1's ten picks permanently removed.
 
 **▶ Demo video (≤3 min):** `demo/draftforge-demo.mp4` in this repository
-(also to be mirrored on YouTube as the public Devpost video — see SUBMISSION.md).
+(58 seconds, recorded from the real running app; also to be mirrored on
+YouTube as the public Devpost video — see SUBMISSION.md).
 
 **Category:** 2 (LoL) — Macro Scouting & Draft Management System,
 Cloud9 × JetBrains “Sky's The Limit” Hackathon 2026.

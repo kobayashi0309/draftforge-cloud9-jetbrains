@@ -59,14 +59,14 @@ AI_SHOWCASE.md in the repository.
 
 AI_SHOWCASE.md in the public repository (Best AI-Powered Workflow Story).
 
-## Links to fill in at submission time
+## Links
 
-- Public repository: PENDING — GitHub repo to be created via the device-flow
-  route (see STATUS.md); URL goes here and into the Devpost form.
-- Live demo: the repository's `app/` folder served statically (GitHub Pages
-  on the same repo, or any static host); URL goes here.
-- Demo video: `demo/draftforge-demo.mp4` in the repo; public YouTube URL
-  goes here once uploaded (upload requires a signed-in browser session).
+- Public repository: https://github.com/kobayashi0309/draftforge-cloud9-jetbrains
+- Live demo (GitHub Pages, verified HTTP 200 on 2026-12-22):
+  https://kobayashi0309.github.io/draftforge-cloud9-jetbrains/app/
+- Demo video: `demo/draftforge-demo.mp4` in the repo (57.8 s, recorded from
+  the real running app). Public YouTube URL still needed for the Devpost
+  form — upload requires a signed-in browser session (see STATUS.md).
 
 ## Verification recorded locally
 
