@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/app/app.js</file>
+  <line>124</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/app.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$(&quot;ban-mode&quot;)</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2</offset>
+  <length>13</length>
+</problem>
+</problems>

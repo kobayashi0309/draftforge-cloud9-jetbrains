@@ -20,16 +20,13 @@
 - Ledger id176 (sheet row 149) updated and read back.
 
 ## Remaining (in order)
-1. **JetBrains WebStorm real use (REQUIRED for eligibility).**
-   Download in progress in the background:
-   `~/workspace/tools/jetbrains/WebStorm-2026.3.2.tar.gz`
-   (946 MB / 1,346 MB at 2026-12-22 14:35 JST; resume with
-   `curl -L -C - -o <file> https://download.jetbrains.com/webstorm/WebStorm-2026.3.2.tar.gz`).
-   When complete: extract, open this project folder in WebStorm headless/GUI
-   so `.idea/` is generated, run the JS inspections on `app/`, then commit
-   `.idea/` + a line in METHODOLOGY.md noting the inspection run, and push.
-   NOTE: README/METHODOLOGY currently describe WebStorm as the project IDE —
-   do NOT submit to Devpost before this step is actually done.
+1. ~~JetBrains WebStorm real use~~ **DONE 2026-12-22 14:4x JST.** Official
+   WebStorm 2026.3.2 (build WS-263.9005.87) downloaded, SHA-256 matched
+   JetBrains' published checksum, and its `inspect.sh` analyzed the whole
+   project (20 warnings/style findings, no errors). Reports committed in
+   `inspections-webstorm/`, log in WEBSTORM.md. (GUI first-run / `.idea/`
+   generation was not completed in the headless environment and is not
+   claimed; the inspection reports are the evidence.)
 2. **YouTube upload** of `demo/draftforge-demo.mp4` (public, ≤3 min OK).
    Needs a signed-in browser session — subagent could not do this.
 3. **Devpost submission**: register/join at https://cloud9.devpost.com/ and

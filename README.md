@@ -11,8 +11,9 @@ YouTube as the public Devpost video — see SUBMISSION.md).
 
 **Category:** 2 (LoL) — Macro Scouting & Draft Management System,
 Cloud9 × JetBrains “Sky's The Limit” Hackathon 2026.
-**Built with:** JetBrains WebStorm 2026.3.2 (project settings committed in
-`.idea/`, Junie guidelines in `.junie/guidelines.md`). Details: METHODOLOGY.md.
+**Built with:** JetBrains WebStorm 2026.3.2 (headless inspections over the
+whole project — reports in `inspections-webstorm/`, log in WEBSTORM.md;
+Junie guidelines in `.junie/guidelines.md`). Details: METHODOLOGY.md.
 **Bonus entry:** AI_SHOWCASE.md (Best AI-Powered Workflow Story).
 
 ## The problem
@@ -59,7 +60,7 @@ All assertions pass (output recorded in SUBMISSION.md).
 
 - `app/` — the tool itself (`index.html`, `style.css`, `data.js`, `model.js`, `app.js`)
 - `tests/` — Node assertions for the draft model
-- `.idea/`, `.junie/` — JetBrains WebStorm project settings and Junie guidelines (committed as tooling evidence, as the hackathon encourages)
+- `inspections-webstorm/`, `WEBSTORM.md`, `.junie/` — WebStorm's own inspection reports over this project, the tooling evidence log, and the Junie guidelines
 - `METHODOLOGY.md` — approach and how the tool answers the category's coaching questions
 - `AI_SHOWCASE.md` — bonus-prize workflow story
 - `SUBMISSION.md` — the exact Devpost form text, ready to paste

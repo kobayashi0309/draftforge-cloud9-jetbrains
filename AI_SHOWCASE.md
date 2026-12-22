@@ -14,11 +14,13 @@ Node assertion before it stayed.
    no build step. Writing the rules once replaced re-explaining them in
    every prompt.
 
-2. **WebStorm as the review surface.** Agent-proposed changes were read in
-   WebStorm's diff view next to the live inspections. The IDE's JavaScript
-   language service caught type/shape mistakes in the dataset objects
-   (a missing `banAgainst` field is exactly the kind of silent data bug
-   that ruins a scouting table) before the browser ever ran the code.
+2. **WebStorm as the review surface.** The finished project was analyzed
+   end-to-end by WebStorm's inspection runner (20 warnings/style findings,
+   no errors; reports in `inspections-webstorm/`). Its JavaScript checks
+   are exactly the net that catches silent dataset shape bugs (a missing
+   `banAgainst` field is the kind of mistake that ruins a scouting table),
+   and its two unresolved-reference warnings correctly pinpointed the one
+   intentional browser/Node duality in `model.js`.
 
 3. **Tests as the contract.** `tests/model.test.mjs` encodes the category
    brief itself: Fearless unavailability, pool shrinkage by role, win-rate

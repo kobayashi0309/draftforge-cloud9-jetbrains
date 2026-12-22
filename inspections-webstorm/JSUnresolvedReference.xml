@@ -1,0 +1,25 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/app/model.js</file>
+  <line>98</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/model.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/app/model.js</file>
+  <line>98</line>
+  <module>cloud9-jetbrains</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/app/model.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>6</length>
+</problem>
+</problems>

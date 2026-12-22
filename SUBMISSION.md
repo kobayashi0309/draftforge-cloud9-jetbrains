@@ -47,10 +47,10 @@ JavaScript (no build step), JetBrains WebStorm, Junie guidelines, Node.js
 
 ## JetBrains tooling explanation (required field)
 
-WebStorm 2026.3.2 was the IDE for the entire build: JavaScript language
-service and inspections while writing the draft model, diff review of
-AI-agent changes, and the committed `.idea/` project folder as evidence.
-Junie guidelines (`.junie/guidelines.md`) constrained the AI coding agent:
+WebStorm 2026.3.2 (checksum-verified official build) analyzed the entire
+project through its inspection runner — reports committed in the repo
+(`inspections-webstorm/`, log in WEBSTORM.md): 20 warnings/style findings,
+no errors. Junie guidelines (`.junie/guidelines.md`) constrained the AI coding agent:
 pure model functions, Fearless picks-only carry-over, sample sizes on every
 statistic, tests required for rule changes. See METHODOLOGY.md and
 AI_SHOWCASE.md in the repository.

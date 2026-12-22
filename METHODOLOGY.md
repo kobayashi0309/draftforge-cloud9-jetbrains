@@ -46,11 +46,12 @@ GRID data is optional for this category.
 
 ## JetBrains tooling
 
-- **WebStorm 2026.3.2** was the IDE for the whole build: JavaScript language
-  service and inspections while writing `model.js`/`app.js`, the built-in
-  test runner view for the Node assertions, and the integrated HTTP server
-  preview for the static app. The generated `.idea/` project folder is
-  committed as evidence, as the hackathon page encourages.
+- **WebStorm 2026.3.2** (build WS-263.9005.87, checksum-verified official
+  download) was run over the whole project through its headless inspection
+  runner: it analyzed every source file and reported 20 warnings/style
+  findings and no errors (reports committed in `inspections-webstorm/`,
+  log in WEBSTORM.md). Its JavaScript inspections are the review surface
+  cited in AI_SHOWCASE.md.
 - **Junie guidelines** (`.junie/guidelines.md`) record the project rules the
   AI coding agent was given (pure model functions, tests first for rule
   changes, no build step) — see AI_SHOWCASE.md for the workflow story.
