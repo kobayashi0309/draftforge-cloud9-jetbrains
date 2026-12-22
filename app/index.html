@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DraftForge — Fearless Draft Scouting & Organizer for Cloud9</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>DraftForge</h1>
+  <p class="tag">Fearless Draft scouting &amp; draft organizer for Cloud9 League of Legends coaches.
+  <strong>Live demo — no install, no login.</strong> Pick an opponent, read the evidence, run the draft.</p>
+  <p class="demo-note">Demo dataset included (labelled, n shown everywhere). Paste a GRID-shaped JSON export in the import box to prep with real data.</p>
+</header>
+
+<main>
+<section id="scouting">
+  <h2>1 · Opponent scouting</h2>
+  <label>Opponent
+    <select id="opponent"></select>
+  </label>
+  <p id="opp-meta"></p>
+  <table id="tendencies"><thead><tr><th>Champion</th><th>Presence</th><th>Pick rate</th><th>Win rate</th><th>Sample (picks)</th></tr></thead><tbody></tbody></table>
+  <h3>How to win — data-backed counter-strategies</h3>
+  <ul id="counters"></ul>
+  <p id="opp-notes" class="notes"></p>
+</section>
+
+<section id="draft">
+  <h2>2 · Fearless Draft organizer (best-of-5)</h2>
+  <p>Click a champion to pick it for the side on the clock. Picks from finished games stay
+  <strong>unavailable for the whole series</strong> — watch the pool shrink into Games 3–5.
+  Bans are per-game only.</p>
+  <div class="controls">
+    <button id="demo" type="button">Load example draft (30 seconds)</button>
+    <button id="ban-mode" type="button">Mode: Pick (click to switch to Ban)</button>
+    <button id="next-game" type="button">Finish game → next game</button>
+    <button id="reset" type="button">Reset series</button>
+    <button id="export" type="button">Export prep sheet (.md)</button>
+  </div>
+  <p id="series-status"></p>
+  <div class="teams">
+    <div><h3>Blue — Cloud9</h3><ol id="blue-picks"></ol><p id="blue-bans" class="bans"></p></div>
+    <div class="winrate"><h3>Live win-rate estimate</h3><p id="winrate">Pick champions to see the estimate.</p><ul id="factors"></ul></div>
+    <div><h3>Red — Opponent</h3><ol id="red-picks"></ol><p id="red-bans" class="bans"></p></div>
+  </div>
+  <p id="pool-status"></p>
+  <div id="champion-grid"></div>
+</section>
+
+<section id="import">
+  <h2>3 · Import real data (optional)</h2>
+  <p>Paste an opponent object in the same JSON shape as <code>data.js</code> (<code>games</code>, <code>picks</code>) and it replaces the demo opponent.</p>
+  <textarea id="import-box" rows="5" placeholder='{"games": 20, "picks": {"Sejuani": {"pick": 8, "banAgainst": 3, "win": 5}}}'></textarea>
+  <button id="import-btn" type="button">Import as “Imported opponent”</button>
+  <p id="import-msg"></p>
+</section>
+</main>
+
+<footer>
+  <p>Built with JetBrains WebStorm (project settings in <code>.idea/</code>, Junie guidelines in <code>.junie/</code>).
+  Methodology and tooling write-up: see the repository README and METHODOLOGY.md. MIT licensed. Original project; not affiliated with Cloud9, Riot Games, or JetBrains.</p>
+</footer>
+<script src="data.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
